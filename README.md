@@ -1,5 +1,9 @@
 # E60-Diesel-Cluster-Reverse
 
+<p align="center">
+  <img src="resources/sprite_output/icons/contact_sheet_0.png" width="200" alt="Contact sheet preview: first 25 of 90 extracted cluster icons">
+</p>
+
 Reverse-engineering the graphics assets of the BMW E60 KOMBI6 diesel instrument cluster
 firmware `9135270S` (Siemens VDO, Fujitsu MB90F395HA) — extracting icons, fonts, sprites,
 and strings to PNG + catalogs, with the end goal of injecting custom assets back into the
