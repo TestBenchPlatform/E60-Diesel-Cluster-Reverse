@@ -1,0 +1,122 @@
+[
+  {
+    "id": 0,
+    "address": "0xf83d7a",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_000_0xF83D7A_20x22.png"
+  },
+  {
+    "id": 1,
+    "address": "0xf83de8",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_001_0xF83DE8_20x22.png"
+  },
+  {
+    "id": 2,
+    "address": "0xf83e56",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_002_0xF83E56_20x22.png"
+  },
+  {
+    "id": 3,
+    "address": "0xf83ec4",
+    "size": 132,
+    "width": 24,
+    "height": 22,
+    "file": "glyph_003_0xF83EC4_24x22.png"
+  },
+  {
+    "id": 4,
+    "address": "0xf83f48",
+    "size": 154,
+    "width": 28,
+    "height": 22,
+    "file": "glyph_004_0xF83F48_28x22.png"
+  },
+  {
+    "id": 5,
+    "address": "0xf83fe2",
+    "size": 132,
+    "width": 24,
+    "height": 22,
+    "file": "glyph_005_0xF83FE2_24x22.png"
+  },
+  {
+    "id": 6,
+    "address": "0xf84066",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_006_0xF84066_20x22.png"
+  },
+  {
+    "id": 7,
+    "address": "0xf840d4",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_007_0xF840D4_20x22.png"
+  },
+  {
+    "id": 8,
+    "address": "0xf84142",
+    "size": 66,
+    "width": 12,
+    "height": 22,
+    "file": "glyph_008_0xF84142_12x22.png"
+  },
+  {
+    "id": 9,
+    "address": "0xf84184",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_009_0xF84184_20x22.png"
+  },
+  {
+    "id": 10,
+    "address": "0xf841f2",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_010_0xF841F2_20x22.png"
+  },
+  {
+    "id": 11,
+    "address": "0xf84260",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_011_0xF84260_20x22.png"
+  },
+  {
+    "id": 12,
+    "address": "0xf842ce",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_012_0xF842CE_20x22.png"
+  },
+  {
+    "id": 13,
+    "address": "0xf8433c",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_013_0xF8433C_20x22.png"
+  },
+  {
+    "id": 14,
+    "address": "0xf843aa",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_014_0xF843AA_20x22.png"
+  }
+]

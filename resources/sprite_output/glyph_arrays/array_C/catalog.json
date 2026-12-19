@@ -1,0 +1,82 @@
+[
+  {
+    "id": 0,
+    "address": "0xf84418",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_000_0xF84418_20x22.png"
+  },
+  {
+    "id": 1,
+    "address": "0xf84486",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_001_0xF84486_20x22.png"
+  },
+  {
+    "id": 2,
+    "address": "0xf844f4",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_002_0xF844F4_20x22.png"
+  },
+  {
+    "id": 3,
+    "address": "0xf84562",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_003_0xF84562_20x22.png"
+  },
+  {
+    "id": 4,
+    "address": "0xf845d0",
+    "size": 66,
+    "width": 12,
+    "height": 22,
+    "file": "glyph_004_0xF845D0_12x22.png"
+  },
+  {
+    "id": 5,
+    "address": "0xf84612",
+    "size": 44,
+    "width": 8,
+    "height": 22,
+    "file": "glyph_005_0xF84612_8x22.png"
+  },
+  {
+    "id": 6,
+    "address": "0xf8463e",
+    "size": 66,
+    "width": 12,
+    "height": 22,
+    "file": "glyph_006_0xF8463E_12x22.png"
+  },
+  {
+    "id": 7,
+    "address": "0xf84680",
+    "size": 66,
+    "width": 12,
+    "height": 22,
+    "file": "glyph_007_0xF84680_12x22.png"
+  },
+  {
+    "id": 8,
+    "address": "0xf846c2",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_008_0xF846C2_20x22.png"
+  },
+  {
+    "id": 9,
+    "address": "0xf84730",
+    "size": 110,
+    "width": 20,
+    "height": 22,
+    "file": "glyph_009_0xF84730_20x22.png"
+  }
+]
