@@ -95,3 +95,12 @@ http-client.private.env.json
 
 .venv
 .idea/*
+
+tools/__pycache__
+
+docs/DEC_18_STATUS.md
+docs/STATUS_DEC19.md
+docs/logo.png
+docs/logo.svg
+
+.DS_Store
